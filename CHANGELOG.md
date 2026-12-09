@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.9](https://github.com/mdn/tree-sitter-mdn/compare/v0.1.8...v0.1.9) (2026-12-09)
+
+
+### Miscellaneous
+
+* **deps:** bump cc from 1.11.3 to 1.12.0 in the cargo group ([#179](https://github.com/mdn/tree-sitter-mdn/issues/179)) ([b2bec42](https://github.com/mdn/tree-sitter-mdn/commit/b2bec42c67806e208a5af98fcf69fc7f0e4ec644))
+* **deps:** bump cc from 1.12.0 to 1.13.0 in the cargo group ([#184](https://github.com/mdn/tree-sitter-mdn/issues/184)) ([fb064a1](https://github.com/mdn/tree-sitter-mdn/commit/fb064a1025061e2db2bc3755a74d1cf2ee37dc76))
+
 ## [0.1.8](https://github.com/mdn/tree-sitter-mdn/compare/v0.1.7...v0.1.8) (2026-11-24)
 
 
