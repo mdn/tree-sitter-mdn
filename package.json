@@ -29,12 +29,12 @@
   "devDependencies": {
     "eslint": "^10.17.0",
     "eslint-config-treesitter": "^1.0.2",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "node-addon-api": "^8.9.2",
     "node-gyp-build": "^4.8.2",
     "prebuildify": "^6.0.1",
-    "tar-fs": ">=3.1.4",
-    "tree-sitter-cli": "^0.27.2"
+    "tar-fs": ">=3.1.5",
+    "tree-sitter-cli": "^0.27.3"
   },
   "peerDependencies": {
     "tree-sitter": "^0.21.1"
